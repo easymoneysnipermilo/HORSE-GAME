@@ -50,3 +50,5 @@ La puntuación más alta se guarda en un archivo `record.txt` que se crea solo.
 
 - `main.py`: el código del juego
 - `sprites/`: las imágenes del caballo
+
+##DIVIERTETEEE
